@@ -14,7 +14,7 @@ let package = Package(
             targets: ["Focuser"]),
     ],
     dependencies: [
-        .package(name: "Introspect", url: "https://github.com/siteline/SwiftUI-Introspect.git", from: "1.4.0-beta.4")
+        .package(name: "Introspect", url: "https://github.com/siteline/SwiftUI-Introspect.git", from: "1.3.0")
     ],
     targets: [
         .target(
