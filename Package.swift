@@ -14,12 +14,17 @@ let package = Package(
             targets: ["Focuser"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/siteline/swiftui-introspect", exact: "1.3.0")
+        .package(url: "https://github.com/siteline/swiftui-introspect", from: "1.4.0-beta.3")
     ],
     targets: [
         .target(
             name: "Focuser",
-            dependencies: [.product(name: "SwiftUIIntrospect", package: "SwiftUI-Introspect")]
+            dependencies: [
+                .product(name: "SwiftUIIntrospect", package: "swiftui-introspect")
+            ],
+            swiftSettings: [
+                .enableExperimentalFeature("StrictConcurrency")
+            ]
         ),
         .testTarget(
             name: "FocuserTests",
